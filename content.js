@@ -39,14 +39,14 @@ window.SITE = {
   },
 
   /* CONTACT FORM
-     Leave endpoint empty ("") and the form opens the visitor's email app
+     Leave endpoint empty ("https://formspree.io/f/mwlbkbaz") and the form opens the visitor's email app
      with the message filled in (works, but less smooth).
      For a proper form that delivers to your inbox, make a free account at
      web3forms.com (paste your key into accessKey, and set endpoint to
      "https://api.web3forms.com/submit")  OR  formspree.io (paste your form
      link into endpoint, leave accessKey empty). */
   form: {
-    endpoint: "",
+    endpoint: "https://formspree.io/f/mwlbkbaz",
     accessKey: ""
   },
 
