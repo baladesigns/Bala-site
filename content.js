@@ -20,8 +20,8 @@ window.SITE = {
   brand: {
     name: "Bhala Designs",
     /* Your logo file. Put it in the images folder and change the name here.
-       (images/logo.svg is a simple placeholder mark - EDIT ME) */
-    logo: "images/logo.svg"
+       ("logo.jpeg" is a simple placeholder mark - EDIT ME) */
+    logo:"logo.jpeg" 
   },
 
   instagram: {
