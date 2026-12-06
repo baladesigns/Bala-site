@@ -31,7 +31,7 @@ window.SITE = {
 
   contact: {
     email: "asstantengineer@gmail.com",      /* EDIT ME - please double-check this spelling */
-    phones: ["+91 7356211876", "+91 8891554439"],
+    phones: [, "+91 8891554439"],
     location: {
       en: "Kuttippuram, Malappuram, Kerala, India",
       ml: "കുറ്റിപ്പുറം, മലപ്പുറം, കേരളം, ഇന്ത്യ"
