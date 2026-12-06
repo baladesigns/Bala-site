@@ -26,12 +26,12 @@ window.SITE = {
 
   instagram: {
     handle: "@bhaladesigns",
-    url: "https://www.instagram.com/bhaladesigns/"
+    url: [ "https://www.instagram.com/bhaladesigns/" ,"https://www.instagram.com/warr_ier_?knvt=Z293c3R2eWM5aWV2&utm_source=qr"]
   },
 
   contact: {
     email: "asstantengineer@gmail.com",      /* EDIT ME - please double-check this spelling */
-    phones: [, "+91 8891554439"],
+    phones: [ "+91 8891554439"] ,
     location: {
       en: "Kuttippuram, Malappuram, Kerala, India",
       ml: "കുറ്റിപ്പുറം, മലപ്പുറം, കേരളം, ഇന്ത്യ"
