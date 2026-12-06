@@ -26,7 +26,7 @@ window.SITE = {
 
   instagram: {
     handle: "@bhaladesigns",
-    url: [ "https://www.instagram.com/bhaladesigns/" ,"https://www.instagram.com/warr_ier_?knvt=Z293c3R2eWM5aWV2&utm_source=qr"]
+    url:  "https://www.instagram.com/bhaladesigns/" 
   },
 
   contact: {
